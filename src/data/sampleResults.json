@@ -1,0 +1,52 @@
+{
+  "results": [
+    {
+      "test_name": "Total Cholesterol",
+      "value": "185 mg/dL",
+      "status": "NORMAL",
+      "explanation": "Your cholesterol level is within the healthy range (less than 200 mg/dL). This reduces your risk of heart disease."
+    },
+    {
+      "test_name": "HDL Cholesterol",
+      "value": "45 mg/dL",
+      "status": "LOW",
+      "explanation": "Your HDL (good) cholesterol is below optimal (should be 40+ mg/dL for men, 50+ mg/dL for women). Consider increasing physical activity and healthy fats in your diet."
+    },
+    {
+      "test_name": "LDL Cholesterol",
+      "value": "125 mg/dL",
+      "status": "NORMAL",
+      "explanation": "Your LDL (bad) cholesterol is at an optimal level (less than 130 mg/dL). This is good for heart health."
+    },
+    {
+      "test_name": "Blood Glucose",
+      "value": "110 mg/dL",
+      "status": "HIGH",
+      "explanation": "Your fasting glucose is slightly elevated (normal: 70-99 mg/dL). Consider reducing sugar intake and consult your doctor about diabetes risk."
+    },
+    {
+      "test_name": "Hemoglobin A1C",
+      "value": "5.2%",
+      "status": "NORMAL",
+      "explanation": "Your A1C level indicates good blood sugar control over the past 2-3 months (normal: less than 5.7%)."
+    },
+    {
+      "test_name": "Vitamin D",
+      "value": "25 ng/mL",
+      "status": "LOW",
+      "explanation": "Your vitamin D level is insufficient (optimal: 30-50 ng/mL). Consider vitamin D supplements and more sun exposure."
+    },
+    {
+      "test_name": "Thyroid TSH",
+      "value": "2.1 mIU/L",
+      "status": "NORMAL",
+      "explanation": "Your thyroid function is normal (normal range: 0.4-4.0 mIU/L). Your thyroid is working properly."
+    },
+    {
+      "test_name": "Blood Pressure",
+      "value": "128/82 mmHg",
+      "status": "HIGH",
+      "explanation": "Your blood pressure is in the elevated range (normal: less than 120/80). Consider lifestyle changes like reduced sodium and increased exercise."
+    }
+  ]
+}

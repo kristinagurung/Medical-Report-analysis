@@ -1,0 +1,44 @@
+MEDICAL LABORATORY REPORT
+=========================
+
+Patient: John Doe
+Date: September 20, 2025
+Doctor: Dr. Smith
+
+LIPID PANEL
+-----------
+Total Cholesterol: 220 mg/dL
+HDL Cholesterol: 35 mg/dL  
+LDL Cholesterol: 150 mg/dL
+
+METABOLIC PANEL
+---------------
+Glucose: 115 mg/dL
+Hemoglobin A1C: 6.2%
+
+VITAMIN LEVELS
+--------------
+Vitamin D: 22 ng/mL
+Vitamin B12: 250 pg/mL
+
+THYROID FUNCTION
+----------------
+TSH: 5.5 mIU/L
+
+VITAL SIGNS
+-----------
+Blood Pressure: 145/92 mmHg
+
+COMPLETE BLOOD COUNT
+--------------------
+Hemoglobin: 11.5 g/dL
+White Blood Cell: 12.5 K/μL
+
+Notes:
+- Patient shows elevated cholesterol levels
+- Blood glucose slightly elevated
+- Vitamin D deficiency noted
+- Thyroid function may need evaluation
+- Blood pressure elevated
+
+Please follow up with primary care physician for treatment recommendations.
